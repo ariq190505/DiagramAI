@@ -1,0 +1,15 @@
+::selection { background-color: rgba(59, 130, 246, 0.3); color: inherit; }
+
+/* Custom running robot animation */
+@keyframes robotRun {
+  0% { transform: translateY(0) rotate(0deg); }
+  25% { transform: translateY(-4px) rotate(10deg); }
+  50% { transform: translateY(0) rotate(0deg); }
+  75% { transform: translateY(-4px) rotate(-10deg); }
+  100% { transform: translateY(0) rotate(0deg); }
+}
+
+.animate-run {
+  animation: robotRun 0.4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+

@@ -1,0 +1,50 @@
+/* App.css — global component overrides */
+
+/* Ensure active cursor-grabbing for drag on canvas */
+.active\:cursor-grabbing:active {
+  cursor: grabbing !important;
+}
+
+/* Ensure TransformComponent fills space */
+.react-transform-wrapper,
+.react-transform-component {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+/* Keyboard shortcut key style */
+.kb-key {
+  padding: 4px 8px;
+  background-color: var(--tw-colors-slate-100, #f1f5f9);
+  border: 1px solid var(--tw-colors-slate-200, #e2e8f0);
+  border-radius: 6px;
+  font-size: 10px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  color: var(--tw-colors-slate-600, #475569);
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+:is(.dark .kb-key) {
+  background-color: #18181b;
+  border-color: #27272a;
+  color: #9ca3af;
+}
+
+/* Enable interactive clicking for Mermaid Nodes */
+.mermaid-box .node rect,
+.mermaid-box .node circle,
+.mermaid-box .node ellipse,
+.mermaid-box .node polygon,
+.mermaid-box .node path,
+.mermaid-box .actor rect,
+.mermaid-box .classGroup rect {
+  transition: all 0.2s ease-in-out;
+}
+
+.mermaid-box .node:hover,
+.mermaid-box .actor:hover,
+.mermaid-box .classGroup:hover,
+.mermaid-box g.label:hover {
+  cursor: pointer !important;
+  filter: brightness(1.2) drop-shadow(0 0 10px rgba(59, 130, 246, 0.4));
+}
